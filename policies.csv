@@ -1,0 +1,16 @@
+id,title,status,version,security_level,effective_date,applies_to,compliance_tags
+1,Cloud Policy V1,DEPRECATED,1.0,internal,,"development,staging",
+2,Cloud Policy V2,CURRENT,2.0,internal,2024-01-01,production,"SOC2,HIPAA"
+3,Compute Guidelines V2,CURRENT,2.0,internal,2023-06-01,"production,staging",
+4,Security Standards 2024,CURRENT,3.0,confidential,2024-01-01,all,"SOC2,ISO27001"
+5,Security Standards 2024 - EMEA Addendum,CURRENT,3.1,confidential,2024-03-01,emea-production,"GDPR,SOC2"
+6,Incident Response Protocol,CURRENT,1.0,confidential,2023-09-01,production,
+7,Database Encryption Standards - UPDATED,CURRENT,2.1,highly-confidential,2024-06-01,production,"PCI-DSS,SOC2"
+8,Database Encryption Standards,DEPRECATED,1.0,internal,,production,
+9,Cost Optimization Guidelines - Finance Approved,CURRENT,1.0,internal,2024-01-15,all,
+10,AI/ML Model Deployment Policy,CURRENT,1.0,confidential,2024-02-01,production,
+11,Cafeteria Menu - Week 42,CURRENT,1.0,public,2024-10-14,,
+12,Holiday Party Logistics,CURRENT,1.0,public,2024-12-01,,
+13,Legacy On-Prem Server Maintenance,LEGACY,1.0,internal,2018-03-01,on-premise,
+14,Disaster Recovery Plan - CONFIDENTIAL,CURRENT,2.0,highly-confidential,2024-01-01,production,
+15,Third-Party Vendor Policy,CURRENT,1.0,internal,2023-11-01,all,
